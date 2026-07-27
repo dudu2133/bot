@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+
+# OpenClaw runtime files
+openclaw.json
+openclaw.json.*
+openclaw-workspace-state.json
+credentials/
+state/
+cache/
+logs/
+devices/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Build outputs
+dist/
+build/
